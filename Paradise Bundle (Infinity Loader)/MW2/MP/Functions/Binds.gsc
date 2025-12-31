@@ -819,3 +819,147 @@ class10()
             self.ChangeClass = undefined; 
         }
 }
+
+nightVision(num)
+{
+    if(!isDefined(self.nightVision))
+    {
+            if(num == 1)
+                self iPrintLn("Press [{+Actionslot 1}] for ^2Night Vision");
+
+            else if(num == 2)
+                self iPrintLn("Press [{+Actionslot 2}] for ^2Night Vision");
+
+            else if(num == 3)
+                self iPrintLn("Press [{+Actionslot 3}] for ^2Night Vision");
+
+            else if(num == 4)
+                self iPrintLn("Press [{+Actionslot 4}] for ^2Night Vision");
+            
+
+            self.nightVision = true;
+
+            while(isDefined(self.nightVision))
+            {
+                if(num == 1)
+                {
+                    if(self isbuttonpressed("+actionslot 1") && !self.menu["isOpen"])
+                        self _SetActionSlot(num, "nightvision");
+
+                    wait .1;
+                }
+                else if(num == 2)
+                {
+                    if(self isbuttonpressed("+actionslot 2") && !self.menu["isOpen"])
+                        self _SetActionSlot(num, "nightvision");
+                    
+                    wait .1;
+                }
+                else if(num == 3)
+                {
+                    if(self isbuttonpressed("+actionslot 3") && !self.menu["isOpen"])
+                        self _SetActionSlot(num, "nightvision");
+
+                    wait .1;
+                }
+                else if(num == 4)
+                {
+                    if(self isbuttonpressed("+actionslot 4") && !self.menu["isOpen"])
+                        self _SetActionSlot(num, "nightvision");
+                    
+                    wait .1;
+                }
+            }
+    }
+    else if(isDefined(self.nightVision)) 
+    { 
+        self iPrintLn("Night Vision Bind [^1OFF^7]");
+        self _SetActionSlot(num, "");
+        self.nightVision = undefined; 
+    }
+}
+
+hostMigration(num)
+{
+    if(!isDefined(self.hostMigrate))
+    {
+            if(num == 1)
+                self iPrintLn("Press [{+Actionslot 1}] for ^2Host Migration");
+
+            else if(num == 2)
+                self iPrintLn("Press [{+Actionslot 2}] for ^2Host Migration");
+
+            else if(num == 3)
+                self iPrintLn("Press [{+Actionslot 3}] for ^2Host Migration");
+
+            else if(num == 4)
+                self iPrintLn("Press [{+Actionslot 4}] for ^2Host Migration");
+            
+
+            self.hostMigrate = true;
+
+            while(isDefined(self.hostMigrate))
+            {
+                if(num == 1)
+                {
+                    if(self isbuttonpressed("+actionslot 1") && !self.menu["isOpen"])
+                        self thread hostmigratelogic();
+
+                    wait .1;
+                }
+                else if(num == 2)
+                {
+                    if(self isbuttonpressed("+actionslot 2") && !self.menu["isOpen"])
+                        self thread hostmigratelogic();
+                    
+                    wait .1;
+                }
+                else if(num == 3)
+                {
+                    if(self isbuttonpressed("+actionslot 3") && !self.menu["isOpen"])
+                        self thread hostmigratelogic();
+
+                    wait .1;
+                }
+                else if(num == 4)
+                {
+                    if(self isbuttonpressed("+actionslot 4") && !self.menu["isOpen"])
+                        self thread hostmigratelogic();
+                    
+                    wait .1;
+                }
+            }
+    }
+    else if(isDefined(self.hostMigrate)) 
+    { 
+        self iPrintLn("Host Migration Bind [^1OFF^7]");
+        self notify("stopHostMigrate");
+        self.hostMigrate = undefined; 
+    }
+}
+
+hostmigrateLogic()
+{
+    self endon("disconnect");
+    self endon("game_ended");
+    self endon("stopHostMigrate");
+
+    for (;;)
+    {
+        foreach(player in level.players)
+        {
+            setDvar("HostMigrationState", "0");
+            player openPopupMenu(game["menu_hostmigration"]);
+            player freezeControlsWrapper(true);
+            wait .1;
+            setDvar("HostMigrationState", "1");
+            wait .1;
+            player closePopupMenu();
+            thread maps\mp\gametypes\_gamelogic::matchStartTimer("match_resuming_in", 5.0);
+            wait 5.0;
+            player freezeControlsWrapper(false);
+            wait 1; 
+        }
+        wait 0.01;
+    }
+}
