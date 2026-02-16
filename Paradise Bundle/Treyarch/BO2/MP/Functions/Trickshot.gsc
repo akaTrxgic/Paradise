@@ -2,7 +2,7 @@ initNoClip()
 {
     if(!level.oomUtilDisabled)
     {
-        if(self.NoClipT == 0)
+        if(!self.NoClipT)
         {
             self thread Noclip();
             self.NoClipT = 1;
@@ -24,9 +24,9 @@ Noclip()
 
     for(;;)
     {
-        if( self secondaryoffhandbuttonpressed() && self.specNadeActive == 0)
+        if( self secondaryoffhandbuttonpressed())
         {
-            if(self.NoClipOBJ == 0)
+            if(!self.NoClipOBJ)
             {
                 self.originObj = spawn( "script_origin", self.origin, 1 );
                 self.originObj.angles = self.angles;
