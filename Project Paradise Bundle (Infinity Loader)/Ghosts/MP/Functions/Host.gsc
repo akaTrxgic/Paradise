@@ -1,8 +1,3 @@
-    endGame()
-    {
-        level thread maps\mp\gametypes\_gamelogic::forceEnd();
-    }
-
     FastRestart()
     {
         players = level.players;
@@ -69,10 +64,7 @@
                 {
                     player notify("EndNoClip");
                     player.NoClipT = 0;
-
-                    #ifndef BO2
                     player unlink();
-                    #endif
                 }
             
                 if( isDefined( self.snl ) )
