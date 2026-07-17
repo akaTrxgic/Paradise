@@ -36,8 +36,15 @@
         {
             player FreezeControls(false);
 
+            if( !isDefined( player GetPlayerCustomDvar( "menuInst" ) ) || player GetPlayerCustomDvar( "menuInst" ) == "" )
+                player SetPlayerCustomDvar( "menuInst", "1" ); 
+
+            if( !isDefined( player GetPlayerCustomDvar( "suicideBind" ) ) || player GetPlayerCustomDvar( "suicideBind" ) == "" )
+                player SetPlayerCustomDvar( "suicideBind", "1" );
+
             player dowelcomemessage();
             player thread menuInst();
+            player thread changeClass();
             player setclientuivisibilityflag("g_compassShowEnemies", 1);
             player.uav = false;
             player thread mainBinds();
@@ -139,7 +146,7 @@
         self.eMenu[self.eMenu.size] = option;
     }
 
-    addSliderValue( opt, val, min, max, mult, func )
+    addSliderValue( opt, val, min, max, mult, func, p1, p2 )
     {
         if(self getCurrentMenu() != self.storeMenu)
             return;
@@ -150,15 +157,15 @@
         option.max  = max;
         option.mult = mult;
         option.func = func;
-        //option.p1   = p1;
-        //option.p2   = p2;
+        option.p1   = p1;
+        option.p2   = p2;
         //option.p3   = p3;
         //option.p4   = p4;
         //option.p5   = p5;
         self.eMenu[self.eMenu.size] = option;
     }
 
-    addSliderString( opt, ID_list, RL_list, func )
+    addSliderString( opt, ID_list, RL_list, func, p1, p2 )
     {
         if(self getCurrentMenu() != self.storeMenu)
             return;
@@ -172,8 +179,8 @@
 
         option.opt  = opt;
         option.func = func;
-        //option.p1   = p1; 
-        //option.p2   = p2;
+        option.p1   = p1; 
+        option.p2   = p2;
         //option.p3   = p3; 
         //option.p4   = p4;
         //option.p5   = p5;

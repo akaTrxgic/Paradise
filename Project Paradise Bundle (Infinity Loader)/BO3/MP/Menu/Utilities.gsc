@@ -212,14 +212,14 @@
 
     setPlayerCustomDvar(dvar, value) 
     {
-        dvar = self getXUID() + "_" + dvar;
+        dvar = self getxuid() + "_" + dvar;
         setDvar(dvar, value);
     }
 
     getPlayerCustomDvar(dvar) 
     {
-        dvar = self getXUID() + "_" + dvar;
-        return getDvar(dvar);
+        dvar = self getxuid() + "_" + dvar;
+        return GetDvarString(dvar);
     }
 
     hasBots()
