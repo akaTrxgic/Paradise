@@ -23,7 +23,7 @@ Join the Discord: https://discord.gg/qbpnQfbVqY
 | **Change Map/Mode** |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ✅   |  ❌ |  ✅ | N/A |
 | **Min/Max Players** |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ✅   |  ❌ |  ✅ | N/A |
 | **Disable DLC**     |  ✅  |  ✅ |  ✅ |  ✅ | N/A |  ✅ |   ✅   |  ❌ |  ❌ | N/A |
-| **Load IL GSC**     |  ✅  |  ✅ |  ❌ |  ✅ |  ❌ |  ❌ |   ❌   |  ❌ |  ❌ |  ✅ |
+| **Load IL GSC**     |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ❌   |  ❌ |  ❌ |  ✅ |
 | **GSC Mem Funcs**   |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ❌ |   ✅   |  ❌ |  ❌ |  ✅ |
 
 | Features (ZM)       | WAW | BO1 | BO2 | Ghosts | AW | BO3 |
