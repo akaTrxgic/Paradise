@@ -55,9 +55,8 @@ Join the Discord: https://discord.gg/qbpnQfbVqY
 * Almost Hit Tracking
 * Wallbang Everything
 * Custom "ragebait" Messages
-* Automatic Bot Spawning 
+* Automatic Bot Spawning (PM only)
 * Supports FFA/SND/TDM
-* Public Match (Pack) & Private Match (Azza)
 * and more!
 
 ### Infinity Loader library versions will **NOT** be receiving any further updates
