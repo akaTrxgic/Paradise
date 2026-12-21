@@ -13,7 +13,7 @@ Join the Discord: https://discord.gg/qbpnQfbVqY
 
 | Features (MP)       | COD4 | WAW | MW2 | BO1 | MW3 | BO2 | Ghosts | AW | BO3 | NX1 |
 | :-----------------: | :--: | :-: | :-: | :-: | :-: | :-: | :----: | :-: | :-: | :-: |
-| **Elevators**       |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ❌ |   ✅   |  ✅ |  ❌ |  ✅ |
+| **Elevators**       |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ✅   |  ✅ |  ❌ |  ✅ |
 | **Bounces**         |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ✅   |  ✅ |  ✅ |  ✅ |
 | **WB Everything**   |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ✅   |  ✅ |  ✅ |  ✅ |
 | **No Barriers**     |  ✅  |  ✅ |  ✅ |  ✅ |  ✅ |  ✅ |   ✅   |  ✅ |  ✅ |  ✅ |
